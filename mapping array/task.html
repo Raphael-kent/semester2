@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let barang = [
+            { nama: "lima ratus", harga: 500 },
+            { nama: "seribu", harga: 1000 },
+            { nama: "seribu + lima ratus", harga: 1500 },
+            { nama: "dua ribu", harga: 2000 },
+            { nama: "dua ribu + lima ratus", harga: 2500 },
+            { nama: "tiga ribu", harga: 3000 },
+        ];
+        let namabarang = barang.map((item)=>{ 
+            return `<h1>${item.nama}</h1>
+            <h2>${item.harga}</h2>
+            <p>bebas</p>`;
+        });
+        document.write(namabarang.join("<br>"));
+    </script>
+</body>
+</html>
